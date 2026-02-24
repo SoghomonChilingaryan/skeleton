@@ -8,13 +8,40 @@ environment:
   sdk: ^3.7.0
 
 dependencies:
+  # a
+  # b
+  bloc: ^9.2.0
+  # c
+  # d
+  # e
+  equatable: ^2.0.8
+  # f
   flutter:
     sdk: flutter
-  bloc: ^9.2.0
   flutter_bloc: ^9.1.1
-  equatable: ^2.0.8
+  # g
+  go_router: ^17.1.0
+  # h
+  # i
+  # j
+  # k
+  # l
+  # m
+  # n
+  # o
+  # p
   provider: ^6.1.2
+  # q
+  # r
+  # s
   shared_preferences: ^2.5.4
+  # t
+  # u
+  # v
+  # w
+  # x
+  # y
+  # z
 
 
 dev_dependencies:

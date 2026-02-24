@@ -6,10 +6,9 @@ import '../config/app_config.dart';
 import 'app.dart';
 
 Future<void> runThisApp(AppConfig appConfig) async {
-  WidgetsFlutterBinding.ensureInitialized();
-
   await runZonedGuarded(
     () async {
+      WidgetsFlutterBinding.ensureInitialized();
       // await SentryFlutter.init((options) {
       //   options
       //     ..dsn = appConfig.sentryUrl

@@ -1,7 +1,4 @@
-
-
 import 'package:flutter/material.dart';
-
 
 class SplashWidget extends StatefulWidget {
   const SplashWidget({super.key});
@@ -14,6 +11,9 @@ class _SplashWidgetState extends State<SplashWidget>
     with SingleTickerProviderStateMixin<SplashWidget> {
   @override
   Widget build(BuildContext context) {
-    return Scaffold(body: Center(child: const CircularProgressIndicator()));
+    return const ColoredBox(
+      color: Colors.white,
+      child: Center(child: CircularProgressIndicator()),
+    );
   }
 }
